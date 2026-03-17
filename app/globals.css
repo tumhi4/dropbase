@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-shell text-white antialiased;
+  font-family: "Press Start 2P", system-ui, sans-serif;
+}
+
+button {
+  @apply transition-transform active:scale-95;
+}
